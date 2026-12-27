@@ -10,4 +10,6 @@ Lay your magnetic stones inside a loop of string. Don't let them click.
 - Touch the string and your stone comes back.
 - Empty your hand first to win.
 
-Play against the computer or pass the device around, with several modes, puzzles, a tutorial and ten art styles.
+Play against the computer, pass the device around, or play online: choose Online, host a room and send friends your guest code. Several modes, puzzles, a tutorial and ten art styles.
+
+Online players connect directly to the host, so they may see each other’s IP addresses. [Third-party licences](THIRD_PARTY_LICENSES.txt).
